@@ -1,0 +1,5 @@
+scripts:
+  setup: |
+    node --version
+    npm --version
+setupAgentStartupPolicy: wait-for-setup
